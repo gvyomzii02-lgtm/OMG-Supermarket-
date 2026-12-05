@@ -1,0 +1,457 @@
+/* PALETTE
+   Main colour (red):      #E30613
+   Accent colour (yellow): #FFD100
+   Light background:       #FFF8E1
+   Text colour:            #222222
+   Dark mode:              background #1A1A1A, cards #2B2B2B
+*/
+
+/* ---------- Base styles (mobile first) ---------- */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #222222;
+    background-color: #FFF8E1;
+}
+
+h1, h2, h3 {
+    font-family: "Baloo 2", Arial, sans-serif;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+h2 {
+    font-size: 24px;
+    color: #E30613;
+    margin-bottom: 16px;
+}
+
+h3 {
+    font-size: 18px;
+}
+
+p {
+    max-width: 480px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+a {
+    color: #E30613;
+}
+
+.container {
+    max-width: 1100px;
+}
+
+.section {
+    padding: 32px 0;
+}
+
+/* ---------- Sticky top bar ---------- */
+.topnav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 16px;
+    background-color: #E30613;
+    box-shadow: 0 4px 10px #999999;
+}
+
+.nav-logo {
+    width: 96px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.small-btn {
+    padding: 8px 16px;
+    font-weight: bold;
+    color: #222222;
+    background-color: #FFD100;
+    border: none;
+    border-radius: 20px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.small-btn:hover {
+    color: #FFD100;
+    background-color: #222222;
+}
+
+.menu-list {
+    display: none;
+    order: 3;
+    width: 100%;
+    flex-direction: column;
+}
+
+.menu-list.open {
+    display: flex;
+}
+
+.menu-list a {
+    padding: 10px 14px;
+    font-weight: bold;
+    color: #FFFFFF;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.menu-list a:hover,
+.menu-list a.active {
+    color: #222222;
+    background-color: #FFD100;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+    padding: 24px 0 40px;
+    text-align: center;
+    background-color: #FFD100;
+}
+
+.hero-logo {
+    width: 100%;
+    max-width: 440px;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 6px 14px #999999;
+}
+
+.sale-line {
+    max-width: 640px;
+    margin: 20px auto 8px;
+    padding: 10px 8px;
+    font-size: 44px;
+    line-height: 1.2;
+    color: #FFFFFF;
+    background-color: #E30613;
+    border-radius: 16px;
+}
+
+.sale-move {
+    display: inline-block;
+    color: #FFD100;
+    animation: slide 1.2s ease-in-out infinite alternate;
+}
+
+.upto {
+    font-size: 18px;
+}
+
+.tagline {
+    font-size: 22px;
+    font-weight: bold;
+    color: #222222;
+}
+
+/* ---------- Buttons ---------- */
+.btn-big {
+    display: inline-block;
+    margin: 8px;
+    padding: 16px 28px;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 50px;
+    box-shadow: 0 4px 10px #999999;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.btn-insta {
+    padding: 20px 36px;
+    font-size: 26px;
+    color: #FFFFFF;
+    background-color: #E30613;
+}
+
+.btn-insta:hover {
+    color: #FFD100;
+    background-color: #222222;
+}
+
+.btn-whatsapp {
+    color: #FFD100;
+    background-color: #222222;
+}
+
+.btn-whatsapp:hover {
+    color: #222222;
+    background-color: #FFFFFF;
+}
+
+/* combined with .btn-insta to make a big yellow button */
+.btn-yellow {
+    color: #222222;
+    background-color: #FFD100;
+}
+
+.btn-yellow:hover {
+    color: #FFFFFF;
+    background-color: #E30613;
+}
+
+.sticky-insta {
+    position: fixed;
+    right: 12px;
+    bottom: 12px;
+    z-index: 200;
+    padding: 12px 18px;
+    font-weight: bold;
+    color: #FFFFFF;
+    text-decoration: none;
+    background-color: #E30613;
+    border-radius: 50px;
+    box-shadow: 0 4px 10px #999999;
+}
+
+/* ---------- Cards ---------- */
+.highlight {
+    padding: 20px;
+    margin-bottom: 16px;
+    color: #FFFFFF;
+    background-color: #E30613;
+    border-radius: 16px;
+    transition: transform 0.3s;
+}
+
+.highlight h3 {
+    color: #FFD100;
+}
+
+.highlight:hover {
+    transform: scale(1.04);
+}
+
+.deal-card,
+.product-card,
+.reel-card {
+    padding: 12px;
+    margin-bottom: 24px;
+    text-align: center;
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    box-shadow: 0 4px 10px #999999;
+    transition: transform 0.3s;
+}
+
+.deal-card:hover,
+.product-card:hover,
+.reel-card:hover {
+    transform: translateY(-6px);
+}
+
+.deal-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: contain;
+}
+
+.product-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.reel-card {
+    border: 3px solid #E30613;
+}
+
+.reel-card .btn-big {
+    margin: 0;
+    padding: 12px 16px;
+    font-size: 18px;
+}
+
+.tag {
+    color: #E30613;
+}
+
+/* ---------- Slider ---------- */
+.slider-box {
+    max-width: 520px;
+    margin: 0 auto 16px;
+}
+
+.slide {
+    display: none;
+    width: 100%;
+    height: 420px;
+    object-fit: contain;
+    background-color: #FFFFFF;
+    border-radius: 16px;
+}
+
+.slide.show {
+    display: block;
+    animation: fadein 0.6s;
+}
+
+/* ---------- Other sections ---------- */
+.follow-banner {
+    margin-top: 24px;
+    padding: 32px 16px;
+    text-align: center;
+    color: #FFFFFF;
+    background-color: #E30613;
+}
+
+.follow-banner h2 {
+    color: #FFD100;
+}
+
+.follow-photo {
+    width: 180px;
+    height: 80px;
+    object-fit: cover;
+    border: 4px solid #FFD100;
+    border-radius: 16px;
+}
+
+.photo-wide {
+    width: 100%;
+    max-width: 360px;
+    height: auto;
+    margin-bottom: 24px;
+    border-radius: 16px;
+    box-shadow: 0 4px 10px #999999;
+}
+
+.promise-list {
+    max-width: 480px;
+    margin: 0 auto 24px;
+    text-align: left;
+    font-weight: bold;
+}
+
+.hours-table {
+    margin: 0 auto 24px;
+    background-color: #FFFFFF;
+    border-collapse: collapse;
+}
+
+.hours-table th,
+.hours-table td {
+    padding: 10px 16px;
+    border: 1px solid #E30613;
+}
+
+.footer {
+    padding: 24px 16px 90px;
+    text-align: center;
+    color: #FFFFFF;
+    background-color: #222222;
+}
+
+.footer a {
+    color: #FFD100;
+}
+
+/* ---------- Animations ---------- */
+.pop {
+    animation: pop 0.6s ease-in-out;
+}
+
+@keyframes pop {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.12);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+@keyframes slide {
+    from {
+        transform: translateX(-14px);
+    }
+    to {
+        transform: translateX(14px);
+    }
+}
+
+@keyframes fadein {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* ---------- Dark mode (class added by script.js) ---------- */
+body.darkmode {
+    color: #F5F5F5;
+    background-color: #1A1A1A;
+}
+
+body.darkmode .deal-card,
+body.darkmode .product-card,
+body.darkmode .reel-card,
+body.darkmode .hours-table,
+body.darkmode .slide {
+    color: #F5F5F5;
+    background-color: #2B2B2B;
+}
+
+body.darkmode .hero {
+    background-color: #4A3F00;
+}
+
+body.darkmode .tagline {
+    color: #FFD100;
+}
+
+/* ---------- Tablet and desktop ---------- */
+@media (min-width: 768px) {
+    h1 {
+        font-size: 46px;
+    }
+
+    .menu-list {
+        display: flex;
+        order: 1;
+        width: auto;
+        flex-direction: row;
+    }
+
+    #theme-button {
+        order: 2;
+    }
+
+    #menu-button {
+        display: none;
+    }
+
+    .hero-logo {
+        max-width: 640px;
+        height: 240px;
+    }
+
+    .sale-line {
+        font-size: 72px;
+    }
+
+    .upto {
+        font-size: 24px;
+    }
+
+    .slide {
+        height: 480px;
+    }
+}
